@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Ho Chi Minh 1",
+    "description": "Lorem Ipsum is simply dummy text of the printing industry.",
+    "start": "star/5stars.png",
+    "source_clip": "sources/HoChiMinh1.mp4"
+  },
+  {
+    "title": "Ho Chi Minh 2",
+    "description": "Lorem Ipsum is simply dummy text of the printing industry.",
+    "start": "star/5stars.png",
+    "source_clip": "sources/HoChiMinh2.mp4"
+  }
+]

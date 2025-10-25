@@ -1,0 +1,7 @@
+[
+  { "title": "Life of Pi", "author": "Davan", "favorite": false },
+  { "title": "Học code today", "author": "Fpt", "favorite": true },
+  { "title": "Learn Angular by example", "author": "Fpt-Aptech", "favorite": true },
+  { "title": "Họ nhà trai", "author": "Nguyễn Anh Tú", "favorite": false },
+  { "title": "Đôi mắt có lửa", "author": "Nguyễn Hùng Sơn", "favorite": true }
+]
